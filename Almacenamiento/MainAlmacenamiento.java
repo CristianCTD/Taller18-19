@@ -1,14 +1,14 @@
-public class Main {
+public class MainAlmacenamiento {
     public static void main(String[] args) {
         Almacenamiento local = new AlmacenamientoLocal();
         GestorArchivos gestorLocal = new GestorArchivos(local);
-        gestorLocal.guardarArchivo("doc1.txt", "Hola local".getBytes());
+        gestorLocal.guardar("doc1.txt", "Hola local".getBytes());
 
         Almacenamiento nube = new AlmacenamientoNube();
         GestorArchivos gestorNube = new GestorArchivos(nube);
-        gestorNube.guardarArchivo("doc1.txt", "Hola nube".getBytes());
+        gestorNube.guardar("doc1.txt", "Hola nube".getBytes());
 
-        byte[] rec = gestorNube.recuperarArchivo("doc1.txt");
+        byte[] rec = gestorNube.recuperar("doc1.txt");
         System.out.println("Contenido recuperado: " + (rec != null ? new String(rec) : "null"));
     }
 }

@@ -1,4 +1,4 @@
-public class Main {
+public class MainAutenticacion {
     public static void main(String[] args) {
         Autenticacion local = new AutenticacionLocal();
         GestorAutenticacion gestorLocal = new GestorAutenticacion(local);

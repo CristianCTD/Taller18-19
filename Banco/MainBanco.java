@@ -1,4 +1,4 @@
-public class Main {
+public class MainBanco {
     public static void main(String[] args) {
         Transferencia transfer = new ServicioTransferencias();
         Retiros retiros = new ServicioRetiros();

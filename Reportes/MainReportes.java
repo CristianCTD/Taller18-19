@@ -1,4 +1,4 @@
-public class Main {
+public class MainReportes {
     public static void main(String[] args) {
         GeneradorReporte pdf = new ReportePDF();
         GestorReportes gestorPdf = new GestorReportes(pdf);

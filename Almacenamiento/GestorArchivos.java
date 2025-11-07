@@ -1,15 +1,15 @@
 public class GestorArchivos {
-    private Almacenamiento almacenamiento;
+    private Almacenamiento estrategia;
 
-    public GestorArchivos(Almacenamiento almacenamiento) {
-        this.almacenamiento = almacenamiento;
+    public GestorArchivos(Almacenamiento estrategia) {
+        this.estrategia = estrategia;
     }
 
-    public void guardarArchivo(String ruta, byte[] contenido) {
-        almacenamiento.guardar(ruta, contenido);
+    public void guardar(String nombre, byte[] datos) {
+        estrategia.guardar(nombre, datos);
     }
 
-    public byte[] recuperarArchivo(String ruta) {
-        return almacenamiento.recuperar(ruta);
+    public byte[] recuperar(String nombre) {
+        return estrategia.recuperar(nombre);
     }
 }
